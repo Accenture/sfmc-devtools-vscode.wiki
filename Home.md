@@ -6,7 +6,7 @@ Accenture SFMC (Salesforce Marketing Cloud) DevTools vscode extension was create
 
 ## How to install the testing version of sfmc devtools vscode extension ?
 
-* Get the [sfmc-devtools-vscode-0.0.1.vsix](https://github.com/Accenture/sfmc-devtools-vscode/blob/94e4315f2e30c4c4e9f87ddb0fbef26ab23f854e/sfmc-devtools-vscode-0.0.1.vsix) file
+* Get the [sfmc-devtools-vscode-0.0.1.vsix](https://github.com/Accenture/sfmc-devtools-vscode/blob/418dff4f0f81bc5899f0860304465b4103474014/sfmc-devtools-vscode-0.0.1.vsix) file
 
 * In Vscode go to Extensions section:
 
@@ -23,13 +23,20 @@ Accenture SFMC (Salesforce Marketing Cloud) DevTools vscode extension was create
 ![image](https://user-images.githubusercontent.com/66126240/235629037-dcce283f-1964-45b0-80da-7340593c9c3b.png)
 
 
-* Wait until the extension completes its installation. After the extension is installed reopen vscode in a project where devtools is initiated. Check if the options DT:Credentials/BU and DT:Commands show up in the status bar and when right clicking on the retrieve/deploy folder you should be able to see  "DT:Retrieve" or "DT:Deploy"
+* Wait until the extension completes its installation. After the extension is installed reopen vscode in a project where devtools is initiated. 
+To initiate DevTools Extension click on `Ctrl+Shift+P` at type at the box on top "SFMC DevTools: Initialize Extension". Hit Enter.
+
+![image](https://github.com/Accenture/sfmc-devtools-vscode/assets/66126240/9b7db165-04c8-4923-84c2-15be7814aa04)
+
+
+Check if the options DT:Credentials/BU and DT:Commands show up in the status bar and when right clicking on the retrieve/deploy folder you should be able to see  "DT:Retrieve" or "DT:Deploy"
 
 ![image](https://user-images.githubusercontent.com/66126240/235632722-ad52c928-0a7a-454a-87a2-545174d4ab92.png)
 
 ![image](https://user-images.githubusercontent.com/66126240/235632913-db9fe2f1-a8aa-4d7a-8341-3939017677ca.png)
 
 ## How to use the sfmc devtools vscode extension ?
+
 
 Currently the extension only allows two mcdev commands: **Retrieve** and **Deploy**.
 
