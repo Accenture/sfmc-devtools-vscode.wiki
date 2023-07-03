@@ -6,7 +6,7 @@ Accenture SFMC (Salesforce Marketing Cloud) DevTools vscode extension was create
 
 ## How to install the testing version of sfmc devtools vscode extension ?
 
-* Get the [sfmc-devtools-vscode-0.0.1.vsix](https://github.com/Accenture/sfmc-devtools-vscode/blob/418dff4f0f81bc5899f0860304465b4103474014/sfmc-devtools-vscode-0.0.1.vsix) file
+* Get the [sfmc-devtools-vscode-0.0.1.vsix](https://github.com/Accenture/sfmc-devtools-vscode/blob/3f9dfaf6ebb965fb53a59ca9173062da638a6d4f/sfmc-devtools-vscode-0.0.1.vsix) file
 
 * In Vscode go to Extensions section:
 
