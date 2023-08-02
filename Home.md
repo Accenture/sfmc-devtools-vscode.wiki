@@ -29,9 +29,7 @@ To initiate DevTools Extension click on `Ctrl+Shift+P` at type at the box on top
 ![image](https://github.com/Accenture/sfmc-devtools-vscode/assets/66126240/9b7db165-04c8-4923-84c2-15be7814aa04)
 
 
-* Check if the options DT:Credentials/BU and DT:Commands show up in the status bar and when right clicking on the retrieve/deploy folder you should be able to see  "DT:Retrieve" or "DT:Deploy"
-
-![image](https://user-images.githubusercontent.com/66126240/235632722-ad52c928-0a7a-454a-87a2-545174d4ab92.png)
+* Check when right clicking on the retrieve/deploy folder you should be able to see  "DT:Retrieve" or "DT:Deploy"
 
 ![image](https://user-images.githubusercontent.com/66126240/235632913-db9fe2f1-a8aa-4d7a-8341-3939017677ca.png)
 
