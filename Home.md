@@ -6,4 +6,5 @@ Accenture SFMC DevTools VS Code Extension was built to simplify the command exec
 
 ## Changelog
 
+## Contacts
 
