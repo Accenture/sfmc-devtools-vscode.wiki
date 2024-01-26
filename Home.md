@@ -9,5 +9,6 @@ Accenture SFMC DevTools VS Code Extension was built to simplify the command exec
 ## Contacts
 
 [Ana Silva](https://www.linkedin.com/in/ana-silva-87238441/)
+
 [Jörn Berkefeld](https://www.linkedin.com/in/joernberkefeld/)
 
