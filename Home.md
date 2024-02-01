@@ -4,6 +4,23 @@ Accenture SFMC DevTools VS Code Extension was built to simplify the command exec
 
 ## Documentation
 
+1. [Home](https://github.com/Accenture/sfmc-devtools-vscode/wiki)
+    * [Introduction](https://github.com/Accenture/sfmc-devtools-vscode/wiki#introduction)
+    * [Documentation](https://github.com/Accenture/sfmc-devtools-vscode/wiki#documentation)
+    * [Changelog](https://github.com/Accenture/sfmc-devtools-vscode/wiki#changelog)
+    * [Contacts](https://github.com/Accenture/sfmc-devtools-vscode/wiki#contacts)
+
+2. [Getting Started](https://github.com/Accenture/sfmc-devtools-vscode/wiki/02.-Getting-Started)
+    * [Pre Requisites](https://github.com/Accenture/sfmc-devtools-vscode/02.-Getting-Started#pre-requisites)
+    * [Install VS Code Extension](https://github.com/Accenture/sfmc-devtools-vscode/02.-Getting-Started#install-vs-code-extension)
+    * [Considerations](https://github.com/Accenture/sfmc-devtools-vscode/02.-Getting-Started#considerations)
+
+3. [Features Overview](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview)
+    * [Menu Commands](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#menu-commands)
+       * [Retrieve](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#retrieve)
+       * [Deploy](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#deploy)
+       * [Copy to another Business Unit](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#copy-to-another-business-unit)
+
 ## Changelog
 
 ## Contacts
