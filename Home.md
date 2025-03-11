@@ -17,9 +17,10 @@ Accenture SFMC DevTools VS Code Extension was built to simplify the command exec
 
 3. [Features Overview](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview)
     * [Menu Commands](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#menu-commands)
-       * [Retrieve](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#retrieve)
+       * [Copy/Copy And Deploy to Business Unit](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#-copy-to-business-unit)
+       * [Delete From Server](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#-delete-from-server)      
        * [Deploy](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#deploy)
-       * [Copy to another Business Unit](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#copy-to-another-business-unit)
+       * [Retrieve](https://github.com/Accenture/sfmc-devtools-vscode/wiki/03.-Features-Overview#retrieve)
 
 ## Changelog
 
